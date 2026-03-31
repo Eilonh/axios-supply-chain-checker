@@ -1,0 +1,2 @@
+# No third-party runtime dependencies.
+# This project uses only the Python standard library.
